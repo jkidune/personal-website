@@ -46,3 +46,6 @@ cloudflare-env.d.ts
 
 # local Cloudflare secrets
 .dev.vars*
+
+# Private source materials for portfolio case studies (contains internal documents; never publish)
+/docs/work materials/
