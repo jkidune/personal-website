@@ -15,6 +15,7 @@ const projectFields = groq`
   githubUrl,
   behanceUrl,
   vimeoUrl,
+  videoUrl,
   techStack,
   services,
   challenge,

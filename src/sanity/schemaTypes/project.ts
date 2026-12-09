@@ -79,6 +79,13 @@ export const project = defineType({
       type: "url",
     }),
     defineField({
+      name: "videoUrl",
+      title: "Video",
+      description:
+        "Optional. A YouTube or Vimeo link, or a self-hosted .mp4 path (e.g. /videos/film.mp4). Shown in place of the cover image.",
+      type: "string",
+    }),
+    defineField({
       name: "techStack",
       title: "Tech stack",
       type: "array",
