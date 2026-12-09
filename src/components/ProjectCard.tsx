@@ -12,9 +12,6 @@ export default function ProjectCard({
   return (
     <Link href={`/work/${project.slug}`} className="project-card">
       <div className="project-card-top">
-        <span className="project-monogram">
-          {(project.client || project.title).slice(0, 2).toUpperCase()}
-        </span>
         <div>
           <strong>{project.client || "Selected project"}</strong>
           <small>{project.year || project.category || "Portfolio"}</small>
