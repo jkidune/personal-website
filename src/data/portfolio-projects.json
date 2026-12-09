@@ -278,7 +278,9 @@
       "Feature: “The invisible architecture: how Ruvu JKT built a self-sustaining Community Learning Centre”",
       "Website analytics monitoring for DVV International and MOJA"
     ],
-    "featured": false
+    "featured": false,
+    "coverUrl": "/images/work/newsletter-cover.jpg",
+    "coverAlt": "Three sections of the DVV International East Africa newsletter, third edition: the welcome, the Uganda–Tanzania peer-learning visit, and the RPL and stakeholder workshops"
   },
   {
     "_id": "local-pt-003",
