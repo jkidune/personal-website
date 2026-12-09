@@ -10,6 +10,13 @@ export const metadata: Metadata = {
   },
   description:
     "Joseph Masonda is a development communications specialist in Dar es Salaam, Tanzania. He turns research and policy on adult learning and education into campaigns, films and stories across Africa.",
+  openGraph: {
+    type: "website",
+    siteName: "Joseph Masonda",
+    title: "Joseph Masonda — Development Communications",
+    description:
+      "Research and policy, turned into stories people act on: campaigns, media, film and design for adult learning and education across Africa.",
+  },
   icons: { icon: "/favicon.ico", apple: "/apple-touch-icon.png" },
 };
 export default function RootLayout({
