@@ -80,7 +80,7 @@ export default async function Home() {
           </div>
           <div className="intro-foot">
             <span>Based in Dar es Salaam, TZ</span>
-            <span>In communications since 2018</span>
+            <span>In communications since 2019</span>
           </div>
         </div>
         <div className="intro-art">
@@ -121,8 +121,8 @@ export default async function Home() {
         </div>
         <div>
           <Icon name="briefcase" />
-          <strong>8 years</strong>
-          <span>in development communications, since 2018</span>
+          <strong>7+ years</strong>
+          <span>in development communications, since 2019</span>
         </div>
         <Link href="/archive">
           <Icon name="article" />

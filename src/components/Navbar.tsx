@@ -119,7 +119,7 @@ export default function Navbar() {
           </a>
           <a
             className="nav-link"
-            href="/JOSEPH%20MASONDA%20RESUME%202026.docx"
+            href="/Joseph-Masonda-CV.pdf"
             download
           >
             <Icon name="download" />

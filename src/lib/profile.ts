@@ -5,7 +5,7 @@ export const profile = {
   email: "kidunejoseph91@gmail.com",
   phone: "+255 719 906 205",
   summary:
-    "Development communications specialist with eight years of experience in visibility, advocacy and media for donor-funded programmes. Joseph turns research and policy on adult learning and education into campaigns, documentaries, explainer films and digital content for audiences in Tanzania, Uganda and across Africa.",
+    "Development communications specialist with more than seven years of experience in visibility, advocacy and media for donor-funded programmes. Joseph turns research and policy on adult learning and education into campaigns, documentaries, explainer films and digital content for audiences in Tanzania, Uganda and across Africa.",
   shortLine:
     "Development communications, film and design from Dar es Salaam.",
   portfolioLinks: [

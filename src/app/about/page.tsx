@@ -18,7 +18,7 @@ export default function AboutPage() {
         action={
           <a
             className="button button-light"
-            href="/JOSEPH%20MASONDA%20RESUME%202026.docx"
+            href="/Joseph-Masonda-CV.pdf"
             download
           >
             <Icon name="download" width="16" height="16" />
