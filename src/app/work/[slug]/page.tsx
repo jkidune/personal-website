@@ -33,6 +33,7 @@ export default async function ProjectPage({ params }: Props) {
     );
   if (!project) notFound();
   const related = projects.filter((p) => p.slug !== slug).slice(0, 2);
+  const video = getVideo(project.videoUrl);
   const facts = [
     ["Client", project.client],
     ["Year", project.year?.toString()],
@@ -54,13 +55,34 @@ export default async function ProjectPage({ params }: Props) {
         {project.description && <p>{project.description}</p>}
       </header>
       <div className="detail-cover">
-        <Image
-          src={project.coverUrl || "/images/paper-flow.webp"}
-          alt={project.coverUrl ? project.coverAlt || project.title : ""}
-          fill
-          priority
-          sizes="(min-width: 1000px) 75vw, 100vw"
-        />
+        {video?.kind === "file" ? (
+          <video
+            src={video.src}
+            poster={project.coverUrl}
+            controls
+            playsInline
+            preload="metadata"
+            aria-label={`${project.title}: video`}
+            style={fillStyle}
+          />
+        ) : video ? (
+          <iframe
+            src={video.src}
+            title={`${project.title}: video`}
+            allow="autoplay; fullscreen; picture-in-picture; encrypted-media"
+            allowFullScreen
+            loading="lazy"
+            style={{ ...fillStyle, border: 0 }}
+          />
+        ) : (
+          <Image
+            src={project.coverUrl || "/images/paper-flow.webp"}
+            alt={project.coverUrl ? project.coverAlt || project.title : ""}
+            fill
+            priority
+            sizes="(min-width: 1000px) 75vw, 100vw"
+          />
+        )}
       </div>
       <div className="detail-layout">
         <div className="card detail-notes">
@@ -86,9 +108,26 @@ export default async function ProjectPage({ params }: Props) {
             <section>
               <h2>Deliverables</h2>
               <ul>
-                {project.deliverables?.map((item) => (
-                  <li key={item}>{item}</li>
-                ))}
+                {project.deliverables?.map((item) =>
+                  typeof item === "string" ? (
+                    <li key={item}>{item}</li>
+                  ) : (
+                    <li key={item.label}>
+                      {item.url ? (
+                        <a
+                          href={item.url}
+                          className="text-link"
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          {item.label}
+                        </a>
+                      ) : (
+                        item.label
+                      )}
+                    </li>
+                  ),
+                )}
               </ul>
             </section>
           )}
@@ -173,4 +212,38 @@ export default async function ProjectPage({ params }: Props) {
       )}
     </main>
   );
+}
+
+// Fills the existing .detail-cover box, the same way next/image's `fill` does.
+const fillStyle = {
+  position: "absolute",
+  inset: 0,
+  width: "100%",
+  height: "100%",
+} as const;
+
+type Video = { kind: "file" | "embed"; src: string };
+
+function getVideo(url?: string): Video | null {
+  if (!url) return null;
+  if (/\.(mp4|webm)(\?.*)?$/i.test(url)) return { kind: "file", src: url };
+  try {
+    const parsed = new URL(url);
+    const host = parsed.hostname.replace(/^www\./, "");
+    if (host === "youtu.be") {
+      const id = parsed.pathname.slice(1);
+      return id ? { kind: "embed", src: `https://www.youtube-nocookie.com/embed/${id}` } : null;
+    }
+    if (host.endsWith("youtube.com")) {
+      const id = parsed.searchParams.get("v") || parsed.pathname.split("/").pop();
+      return id ? { kind: "embed", src: `https://www.youtube-nocookie.com/embed/${id}` } : null;
+    }
+    if (host.endsWith("vimeo.com")) {
+      const id = parsed.pathname.split("/").find((part) => /^\d+$/.test(part));
+      return id ? { kind: "embed", src: `https://player.vimeo.com/video/${id}` } : null;
+    }
+  } catch {
+    return null;
+  }
+  return null;
 }

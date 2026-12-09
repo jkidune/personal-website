@@ -15,11 +15,13 @@ export type Project = {
   githubUrl?: string;
   behanceUrl?: string;
   vimeoUrl?: string;
+  /** YouTube or Vimeo page URL, or a self-hosted .mp4 path such as /videos/film.mp4 */
+  videoUrl?: string;
   techStack?: string[];
   services?: string[];
   challenge?: string;
   approach?: string;
-  deliverables?: string[];
+  deliverables?: Array<string | { label: string; url?: string }>;
   outcome?: string;
   gallery?: Array<{
     url?: string;
