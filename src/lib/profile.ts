@@ -32,6 +32,16 @@ export const experience = [
     period: "January 2024 - Present",
   },
   {
+    organization: "Barons Digital Company Limited",
+    role: "Founder and CEO",
+    period: "Present",
+  },
+  {
+    organization: "Sustainable Agriculture Tanzania",
+    role: "Senior Communication Officer",
+    period: "January 2020 - December 2023",
+  },
+  {
     organization: "SAT Holistic Group",
     role: "Marketing Associate",
     period: "February 2019 - December 2019",
