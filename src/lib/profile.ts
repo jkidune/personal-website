@@ -22,19 +22,19 @@ export const profile = {
 
 export const experience = [
   {
-    organization: "DVV International African Continental Project (ACP) / MOJA Africa",
-    role: "Communications Coordinator (Remote)",
+    organization: "African Continental Project (ACP) – MOJA Platform",
+    role: "East Africa Communication Manager",
     period: "January 2024 - Present",
   },
   {
     organization: "DVV International",
-    role: "Advocacy and Communication Officer",
+    role: "Advocacy and Communication Manager",
     period: "January 2024 - Present",
   },
   {
     organization: "SAT Holistic Group",
-    role: "Communication and Marketing Officer",
-    period: "CV documented role",
+    role: "Marketing Associate",
+    period: "February 2019 - December 2019",
   },
 ];
 

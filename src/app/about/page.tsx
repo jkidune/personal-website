@@ -7,7 +7,7 @@ import Icon from "@/components/Icon";
 export const metadata: Metadata = {
   title: "About me",
   description:
-    "Joseph Masonda: Advocacy and Communication Officer at DVV International East Africa and Communications Coordinator for MOJA Africa, based in Dar es Salaam.",
+    "Joseph Masonda: Advocacy and Communication Manager at DVV International and East Africa Communication Manager for the MOJA platform (African Continental Project), based in Dar es Salaam.",
 };
 export default function AboutPage() {
   return (
