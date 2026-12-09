@@ -5,7 +5,7 @@ export const profile = {
   email: "kidunejoseph91@gmail.com",
   phone: "+255 719 906 205",
   summary:
-    "Development communications specialist with eight years of experience in visibility, advocacy and media for donor-funded programmes. Joseph turns research and policy on adult learning and education into campaigns, documentaries, explainer films and digital content for audiences in Tanzania, Uganda and across Africa.",
+    "Development communications specialist with more than seven years of experience in visibility, advocacy and media for donor-funded programmes. Joseph turns research and policy on adult learning and education into campaigns, documentaries, explainer films and digital content for audiences in Tanzania, Uganda and across Africa.",
   shortLine:
     "Development communications, film and design from Dar es Salaam.",
   portfolioLinks: [
@@ -22,19 +22,19 @@ export const profile = {
 
 export const experience = [
   {
-    organization: "DVV International African Continental Project (ACP) / MOJA Africa",
-    role: "Communications Coordinator (Remote)",
+    organization: "African Continental Project (ACP) – MOJA Platform",
+    role: "East Africa Communication Manager",
     period: "January 2024 - Present",
   },
   {
     organization: "DVV International",
-    role: "Advocacy and Communication Officer",
+    role: "Advocacy and Communication Manager",
     period: "January 2024 - Present",
   },
   {
     organization: "SAT Holistic Group",
-    role: "Communication and Marketing Officer",
-    period: "CV documented role",
+    role: "Marketing Associate",
+    period: "February 2019 - December 2019",
   },
 ];
 
