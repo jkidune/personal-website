@@ -82,7 +82,7 @@ export default function Navbar() {
           />
           <span>
             <strong>Joseph Masonda</strong>
-            <small>Communications & design</small>
+            <small>Development communications</small>
           </span>
         </Link>
         <p className="nav-label">Explore</p>
@@ -115,16 +115,6 @@ export default function Navbar() {
           >
             <Icon name="pen" />
             <span>Medium</span>
-            <Icon name="arrow" className="external-icon" />
-          </a>
-          <a
-            className="nav-link"
-            href="https://bento.me/joseph-masonda"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <Icon name="globe" />
-            <span>Bento</span>
             <Icon name="arrow" className="external-icon" />
           </a>
           <a

@@ -3,7 +3,12 @@ import { getProjects } from "@/lib/projects";
 import PageHeader from "@/components/PageHeader";
 import ProjectCollection from "@/components/ProjectCollection";
 import Icon from "@/components/Icon";
-export const metadata: Metadata = { title: "Projects" };
+import Link from "next/link";
+export const metadata: Metadata = {
+  title: "Projects",
+  description:
+    "Development communications case studies by Joseph Masonda: explainer films, documentaries, advocacy, campaigns and network communications for adult learning and education.",
+};
 export default async function WorkPage() {
   const { projects, unavailable } = await getProjects();
   return (
@@ -11,7 +16,7 @@ export default async function WorkPage() {
       <PageHeader
         eyebrow="The portfolio"
         title="Projects"
-        description="A collection of work across communication, digital design, and storytelling. Different challenges, one thoughtful approach."
+        description="Development communications case studies first: research to content, documentary and film, campaigns and network communications. Earlier web projects follow, under Design lab."
       />
       {projects.length ? (
         <ProjectCollection projects={projects} />
@@ -23,16 +28,11 @@ export default async function WorkPage() {
               ? "The collection is temporarily unavailable."
               : "More work is on the way."}
           </h2>
-          <p>In the meantime, explore my portfolio on Bento.</p>
-          <a
-            href="https://bento.me/joseph-masonda"
-            target="_blank"
-            rel="noreferrer"
-            className="button button-dark"
-          >
-            Explore portfolio
+          <p>In the meantime, get in touch to see examples of my work.</p>
+          <Link href="/contact" className="button button-dark">
+            Get in touch
             <Icon name="arrow" />
-          </a>
+          </Link>
         </div>
       )}
     </main>
