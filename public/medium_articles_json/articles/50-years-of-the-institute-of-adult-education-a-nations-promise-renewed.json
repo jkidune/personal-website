@@ -22,10 +22,9 @@
   "featured": true,
   "status": "published",
   "coverImage": {
-    "src": null,
-    "alt": "",
-    "credit": null,
-    "note": "Add a locally hosted cover image before publishing."
+    "src": "/images/articles/institute-adult-education-50-years.webp",
+    "alt": "An open book becomes a golden staircase leading toward a seedling, set against layered paper in the shape of Tanzania.",
+    "credit": "AI-generated editorial artwork"
   },
   "content": [
     {

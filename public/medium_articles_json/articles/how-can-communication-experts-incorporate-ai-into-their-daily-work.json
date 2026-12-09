@@ -22,10 +22,9 @@
   "featured": false,
   "status": "published",
   "coverImage": {
-    "src": null,
-    "alt": "",
-    "credit": null,
-    "note": "Add a locally hosted cover image before publishing."
+    "src": "/images/articles/communication-experts-ai.webp",
+    "alt": "A calm editorial desk with an open notebook, microphone, film strip and speech cards connected to a violet glass assistant orb.",
+    "credit": "AI-generated editorial artwork"
   },
   "content": [
     {

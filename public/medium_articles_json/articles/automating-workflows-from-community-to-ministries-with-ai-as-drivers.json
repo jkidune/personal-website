@@ -22,10 +22,9 @@
   "featured": true,
   "status": "published",
   "coverImage": {
-    "src": null,
-    "alt": "",
-    "credit": null,
-    "note": "Add a locally hosted cover image before publishing."
+    "src": "/images/articles/automating-workflows.webp",
+    "alt": "A handcrafted model linking a community classroom, an education institution and a civic building with copper lines and violet glass nodes.",
+    "credit": "AI-generated editorial artwork"
   },
   "content": [
     {

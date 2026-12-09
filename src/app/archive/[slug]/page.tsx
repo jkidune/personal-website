@@ -14,7 +14,28 @@ export async function generateStaticParams() {
 }
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const article = await getPublishedArticle((await params).slug);
-  return { title: article?.title || "Story", description: article?.summary };
+  const cover = article ? articleArtwork(article) : undefined;
+
+  return {
+    title: article?.title || "Story",
+    description: article?.summary,
+    openGraph: cover
+      ? {
+          type: "article",
+          title: article?.title,
+          description: article?.summary,
+          images: [{ url: cover, alt: article?.coverImage?.alt || article?.title }],
+        }
+      : undefined,
+    twitter: cover
+      ? {
+          card: "summary_large_image",
+          title: article?.title,
+          description: article?.summary,
+          images: [cover],
+        }
+      : undefined,
+  };
 }
 export default async function ArchiveArticlePage({ params }: Props) {
   const article = await getPublishedArticle((await params).slug);

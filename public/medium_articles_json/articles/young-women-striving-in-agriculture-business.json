@@ -23,10 +23,9 @@
   "featured": false,
   "status": "published",
   "coverImage": {
-    "src": null,
-    "alt": "",
-    "credit": null,
-    "note": "Add a locally hosted cover image before publishing."
+    "src": "/images/articles/young-women-agriculture-business.webp",
+    "alt": "A young Tanzanian woman carries a basket of eggs and vegetables among sunflowers, crops and poultry on her farm.",
+    "credit": "AI-generated editorial artwork"
   },
   "content": [
     {
