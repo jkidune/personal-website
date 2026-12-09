@@ -1,64 +1,371 @@
 [
   {
+    "_id": "cs-moja-glossary",
+    "title": "MOJA ALE Glossary Explainer Series",
+    "slug": "moja-ale-glossary-explainer-series",
+    "category": "Research to content",
+    "client": "MOJA Africa · DVV International ACP",
+    "year": 2026,
+    "role": "Communications Coordinator: script and animation",
+    "services": [
+      "Research to content",
+      "Animation",
+      "Pan-African network"
+    ],
+    "techStack": [
+      "Remotion",
+      "Figma",
+      "After Effects",
+      "ElevenLabs"
+    ],
+    "description": "A 45-second animated film that turns a dense UNESCO definition of “informal learning” into a question any adult can answer. It is the first of 100 planned films for MOJA’s pan-African adult-education glossary.",
+    "fullDescription": "MOJA is a free online platform for adult learning and education (ALE) professionals in Africa, in English and French. It went live on 25 March 2021 and is part of DVV International’s African Continental Project, run from Cape Town since 2023. Its ALE glossary defines core terms drawn from UNESCO’s sixth Global Report on Adult Learning and Education (GRALE 6), and asks practitioners whether each definition works in their own context.",
+    "challenge": "Glossary definitions are written for researchers, not for community facilitators or the public. The UNESCO definition of informal learning is two sentences of policy language: “intentional or deliberate but… not institutionalized”. The terms also mean different things in different places. MOJA needed the glossary to start conversations across a continent of 54 countries and many languages, not sit as a reference page.",
+    "approach": "• Wrote the script and animated the film myself.\n• Started from the viewer’s own experience: “Who taught you to cook? To fix a bike? To bargain at the market?”\n• Reduced the definition to one idea: learning you set out to do, with no institution behind it.\n• Added one African data point, checked against its source: formal training reaches about six in every hundred young workers in Africa (ILO Working Paper 49).\n• Showed how the meaning shifts by context, contrasting UNESCO’s “deliberate” with the European (Cedefop) view that it can be unplanned.\n• Closed with a call to action that sends viewers back to MOJA to add their own definition.\n• Designed it vertical (9:16) for mobile and social, in MOJA’s brand colours, with every claim sourced in the script.\n• Turned the method into a training package (presentation, notes, toolkit and worked example). I delivered it to stakeholders on 13 August 2026, during the three-day Advocacy Training on Advancing ANFE in Dar es Salaam.",
+    "outcome": "Published on LinkedIn and on the MOJA platform. “Informal Learning” is the first of 100 planned glossary films. It gives MOJA a repeatable format: one term, one question, one sourced fact, one invitation to respond. The training package means partners can produce the next films without starting from scratch.",
+    "deliverables": [
+      {
+        "label": "“Informal Learning” explainer film (45 seconds, 9:16): watch on LinkedIn",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536441709178712064"
+      },
+      "Script with a source table (UIS, ILO, Cedefop)",
+      "Storyboard and brand colour system",
+      "Training package: presentation, notes, toolkit and worked example",
+      {
+        "label": "MOJA ALE glossary",
+        "url": "https://www.mojaafrica.net/en/ale-glossary"
+      }
+    ],
+    "videoUrl": "/videos/moja-informal-learning.mp4",
+    "coverUrl": "/images/work/moja-glossary-cover.jpg",
+    "coverAlt": "Three frames from the Informal Learning film: “To fix a bike?”, “Learning you set out to do” and “6 in 100”",
+    "gallery": [
+      {
+        "url": "/images/work/moja-glossary-still-1.jpg",
+        "alt": "Film frame: “To fix a bike?” with an illustrated bicycle",
+        "caption": "The hook: start with something everyone has learned outside school."
+      },
+      {
+        "url": "/images/work/moja-glossary-still-3.jpg",
+        "alt": "Film frame: “Learning you set out to do” with a target icon",
+        "caption": "A 36-word definition reduced to one idea."
+      },
+      {
+        "url": "/images/work/moja-glossary-still-2.jpg",
+        "alt": "Film frame: “6 in 100 young workers in Africa are reached by formal training”, shown as a dot grid",
+        "caption": "One sourced number: about 6 in 100 young workers in Africa (ILO)."
+      }
+    ],
+    "featured": true
+  },
+  {
+    "_id": "cs-documentary-film",
+    "title": "Documentary & Film: Making Adult Education Visible",
+    "slug": "documentary-film-adult-education",
+    "category": "Documentary & film",
+    "client": "DVV International East Africa",
+    "year": 2026,
+    "role": "Director, Producer, Camera & Editor",
+    "services": [
+      "Documentary",
+      "Field storytelling",
+      "Programme visibility"
+    ],
+    "techStack": [
+      "Sony α7 IV",
+      "Panasonic Lumix"
+    ],
+    "description": "Documentaries that take adult-learning programmes out of reports and into the communities they serve, so government, partners and donors can see what works in Tanzania’s Community Learning Centres.",
+    "fullDescription": "Tanzania’s Integrated Community-Based Adult Education (ICBAE) programme runs through Community Learning Centres (CLCs). These are places where adults and out-of-school youth learn literacy alongside practical skills. DVV International supports the programme with government and local partners. Reports alone rarely show what a CLC looks like, or what it changes for a learner.",
+    "challenge": "Partners and officials need to see that a model works, and that it can be repeated in another district, before they back it. Not every decision-maker can visit a CLC. The films had to show results through learners’ own voices, keep the policy point clear, and be short enough to share.",
+    "approach": "• Planned, shot, edited, directed and produced each DVV film, from story outline and field interviews to the final cut.\n• Built each film around one question a decision-maker would ask. In Beyond Literacy, it’s what learning does for livelihoods in Hogoro and Matomondo. In A Replicable Model, it’s whether Ruvu JKT CLC’s practices can work elsewhere. In Tech in Coastal CLCs, it’s how young people turn technology skills into work.\n• Let learners, facilitators and local officials carry the story.\n• Paired the Ruvu JKT film with a written best-practice compendium, the Kibaha Blueprint (in Swahili), which I edited and wrote. The evidence now exists on screen and on paper.\n• Coordinating DVV International’s 2021–2026 programme documentary with an external production company. I brief the crew, prepare interview letters, review scripts and set up interviews. The film is in production.\n• Developing When the River Teaches You, an upcoming documentary scripted from field interviews at Kibaha CLC.",
+    "outcome": "Three documentaries were published on DVV International East Africa’s YouTube channel between 2025 and 2026, and four earlier films are on Vimeo. Together they give the ICBAE programme a shared visual record that partners, officials and donors can watch in under 15 minutes per film.",
+    "deliverables": [
+      {
+        "label": "Beyond Literacy: How CLCs in Dodoma are building skills, livelihoods and community resilience · DVV International, 2026, 14:34",
+        "url": "https://youtu.be/ikvHfeWP19Q"
+      },
+      {
+        "label": "A Replicable Model for Sustainable Adult Education (Ruvu JKT CLC, Kibaha) · DVV International, 2026, 10:50",
+        "url": "https://youtu.be/Th4Qe_xkbxk"
+      },
+      {
+        "label": "Tech in Coastal CLCs: Youth turning skills into work · DVV International, 2025, 11:21",
+        "url": "https://youtu.be/LoqA_f8XtAU"
+      },
+      {
+        "label": "The Official Launch and Dissemination Conference: ICBAE · DVV International, 2025, 2:46",
+        "url": "https://vimeo.com/1095523361"
+      },
+      {
+        "label": "Farmers in Uluguru Mountain · Sustainable Agriculture Tanzania, 2024, 5:20",
+        "url": "https://vimeo.com/901034125"
+      },
+      {
+        "label": "Pastoralist Making a Change · Sustainable Agriculture Tanzania, 2023, 4:15",
+        "url": "https://vimeo.com/796888764"
+      },
+      {
+        "label": "Adult Literacy Education · DVV International, 2022, 4:10",
+        "url": "https://vimeo.com/755457466"
+      },
+      "Kibaha Blueprint: best-practice compendium for Ruvu JKT CLC (editor and copywriter)"
+    ],
+    "videoUrl": "https://youtu.be/ikvHfeWP19Q",
+    "vimeoUrl": "https://vimeo.com/user68688471",
+    "coverUrl": "/images/work/film-cover-herders.jpg",
+    "coverAlt": "Three herders in red shuka walk along a green path, seen from behind",
+    "gallery": [
+      {
+        "url": "/images/work/film-icbae-launch.jpg",
+        "alt": "Officials cut the ribbon at the ICBAE launch conference",
+        "caption": "Official launch of the ICBAE programme guidelines (2025)."
+      },
+      {
+        "url": "/images/work/film-icbae-conference.jpg",
+        "alt": "Delegates at round tables during the ICBAE launch conference",
+        "caption": "Delegates at the ICBAE launch and dissemination conference."
+      },
+      {
+        "url": "/images/work/film-pastoralist-aerial.jpg",
+        "alt": "Aerial view of a red-roofed building surrounded by red earth and trees",
+        "caption": "Pastoralist Making a Change (2023)."
+      },
+      {
+        "url": "/images/work/film-kibaha-blueprint-cover.jpg",
+        "alt": "Cover of the Kibaha Blueprint best-practice compendium, in Swahili",
+        "caption": "Kibaha Blueprint: the written companion to A Replicable Model."
+      }
+    ],
+    "featured": true
+  },
+  {
+    "_id": "cs-advocacy-strategy",
+    "title": "From Evidence to Influence: Advocacy Strategy & Training",
+    "slug": "advocacy-strategy-and-training",
+    "category": "Campaigns & advocacy",
+    "client": "DVV International East Africa",
+    "year": 2026,
+    "role": "Advocacy and Communication Officer",
+    "services": [
+      "Advocacy strategy",
+      "Audience mapping",
+      "Capacity building"
+    ],
+    "description": "Updating DVV International’s East Africa advocacy strategy so that evidence from Community Learning Centres reaches the people who fund and shape adult education. Then turning it into training, media work and a national literacy campaign.",
+    "fullDescription": "DVV International’s advocacy strategy for East Africa guides how its teams in Tanzania and Uganda make the case for adult learning and education (ALE). In 2026 I updated it. I added new target audiences and a capacity-building section, so the strategy could be used by the partners who carry the message, not only by staff.",
+    "challenge": "Adult and non-formal education is often treated as an add-on to formal schooling. The evidence that it works exists, in Community Learning Centres and programme data. But it rarely reaches decision-makers in a form they can act on. A strategy that only staff use can’t change that on its own.",
+    "approach": "• Widened the audience map. Beyond ministries, local government and donors, I added audiences that can fund or amplify adult learning but were not being addressed. Each audience gets its own reason to care and its own ask.\n• Kept the decision rule simple. Before acting, ask three questions. Is there a decision window? Do we have proof ready? Who can make the ask with us?\n• Added capacity building, so partners, officers and journalists are equipped to carry the message themselves.\n• Moved from document to practice. The thinking went into the three-day Advocacy Training on Advancing ANFE in Tanzania (11–13 August 2026, Dar es Salaam), organised by DVV International and ACP/MOJA. On the final day I delivered a training package on turning technical terms into short explainer films.\n• Supported training, editing, implementation and distribution for Tanzania’s national ANFE advocacy strategy for 2026–2029, a separate strategy built by a stakeholder coalition.",
+    "outcome": "The approach was put to work at International Literacy Week 2026: a media workshop for 18 journalists, a 90-minute TV debate on TBC1, and visibility at the national commemoration, attended by adult education officers from all 26 mainland regions. See the International Literacy Week case study.",
+    "deliverables": [
+      "Updated DVV International East Africa advocacy strategy: new target audiences and a capacity-building section (internal)",
+      "Three-day Advocacy Training on Advancing ANFE: explainer-film training package",
+      "Editing, implementation and distribution support for the national ANFE advocacy strategy 2026–2029"
+    ],
+    "coverUrl": "/images/work/advocacy-strategy-cover.jpg",
+    "coverAlt": "Mockup of the printed DVV International East Africa Advocacy Strategy",
+    "featured": true
+  },
+  {
+    "_id": "cs-moja-network",
+    "title": "Communicating a Pan-African Learning Network",
+    "slug": "moja-pan-african-network-communications",
+    "category": "Network communications",
+    "client": "MOJA Africa · DVV International ACP",
+    "year": 2026,
+    "role": "Communications Coordinator (remote)",
+    "services": [
+      "Network communications",
+      "Platform content",
+      "Partner engagement"
+    ],
+    "techStack": [
+      "Google Analytics",
+      "Remotion"
+    ],
+    "description": "Communications for MOJA, a free, bilingual platform for Africa’s adult-education community: explainer content, articles, webinars, partner outreach and analytics that help practitioners across the continent find and use it.",
+    "fullDescription": "MOJA is a free online platform for adult learning and education (ALE) professionals in Africa. It went live on 25 March 2021 in English and French, as a place to share resources, articles, news and events, and article writers host webinars to discuss their work. Since 2023 MOJA has been part of DVV International’s African Continental Project (ACP), run from Cape Town, which works with partners including the West African network PAMOJA.",
+    "challenge": "A continental platform only works if practitioners know it exists, find something useful there and come back. The audience is spread across many countries and languages. Communications had to explain what MOJA offers, bring in East African voices and content, and show what was working.",
+    "approach": "• Explained the platform in under two minutes. A 1:52 explainer walks viewers through articles, resources, country pages, the directory, African research and the MOJA Journal, and ends with a sign-up call.\n• Wrote for the platform. For example, Literacy in Action Across East Africa (MOJA magazine, October 2026) covers the 2026 literacy commemorations in Uganda and Tanzania. Earlier, How can we use the MOJA platform in Tanzania? (2024) made the case to Tanzanian practitioners.\n• Turned research language into public content with the ALE Glossary Explainer Series, starting with “Informal Learning”, the first of 100 planned films.\n• Engaged partners. Proposed MOJA webinars, MOJA membership and the digitising of partner publications. Developed a webinar concept on skills development and non-formal education in East Africa.\n• Monitored the MOJA website in Google Analytics to see what practitioners read and where they came from.",
+    "outcome": "MOJA now has an explainer that introduces the whole platform in under two minutes, regular East African stories on the platform, and a glossary film format that partners can reproduce.",
+    "deliverables": [
+      "MOJA platform explainer (1:52, 16:9)",
+      {
+        "label": "Article: Literacy in Action Across East Africa (MOJA, 15 October 2026)",
+        "url": "https://www.mojaafrica.net/en/magazine/literacy-in-action-across-east-africa"
+      },
+      {
+        "label": "Article: How can we use the MOJA platform in Tanzania? (2024)",
+        "url": "/archive/how-can-we-use-the-moja-platform-in-tanzania"
+      },
+      "ALE Glossary Explainer Series and training package",
+      "Webinar concept: skills development and non-formal education in East Africa",
+      "Website analytics monitoring"
+    ],
+    "videoUrl": "/videos/moja-platform-explainer.mp4",
+    "liveUrl": "https://www.mojaafrica.net/en",
+    "coverUrl": "/images/work/moja-network-cover.jpg",
+    "coverAlt": "Frame from the MOJA platform explainer showing the “Country pages” section with a map of Africa",
+    "featured": false
+  },
+  {
+    "_id": "cs-ilw-2026",
+    "title": "International Literacy Week 2026: Campaign and Media",
+    "slug": "international-literacy-week-2026",
+    "category": "Campaigns & advocacy",
+    "client": "DVV International East Africa",
+    "year": 2026,
+    "role": "Advocacy and Communication Officer",
+    "services": [
+      "Campaign",
+      "Media outreach",
+      "Event communications"
+    ],
+    "description": "A national literacy campaign built around one idea: adult education is a pathway, not a remedy. Journalists, a prime-time TV debate, branded visibility at the national commemoration, and a regional write-up for MOJA.",
+    "fullDescription": "Every September, Tanzania marks International Literacy Day and National Adult Education Week. In 2026 the theme was “Literacy for People, the Planet and Prosperity”. DVV International and the Institute of Adult Education (IAE) used the week to bring adult and non-formal education into national media, and into the room where councils set their priorities.",
+    "challenge": "Literacy Week is crowded with speeches and ceremonies, and adult education rarely makes the news beyond them. The campaign had to give journalists a reason to cover the sector, and give officials something to act on.",
+    "approach": "• Prepared journalists first. A workshop on 7 September in Dar es Salaam, co-hosted by the IAE and DVV International with the Ministry and PO-RALG, briefed 18 journalists from print, TV, radio and digital media.\n• Took the debate to prime time. A 90-minute special on second-chance education on TBC1’s Mizani, with the IAE leadership, the Ministry and other voices.\n• Made the sector visible at the national commemoration in Bariadi, Simiyu (21–25 September): branded T-shirts, a stadium banner, an exhibition booth and publications.\n• Supported regional and district events in Dar es Salaam, Kisarawe and Kibaha with branded materials.\n• Wrote the regional story for MOJA, linking Tanzania’s week with Uganda’s.",
+    "outcome": "Adult education officers from all 26 mainland regions and 184 councils attended the national commemoration. Their priorities included council financing, more adult classes, better data and better coordination. These are the same issues the advocacy strategy sets out to move.",
+    "deliverables": [
+      "Media workshop for 18 journalists",
+      "TBC1 Mizani special (90 minutes)",
+      "700 branded T-shirts, a stadium banner and an exhibition booth for the national commemoration",
+      {
+        "label": "Article: Literacy in Action Across East Africa (MOJA, 15 October 2026)",
+        "url": "https://www.mojaafrica.net/en/magazine/literacy-in-action-across-east-africa"
+      }
+    ],
+    "liveUrl": "https://www.mojaafrica.net/en/magazine/literacy-in-action-across-east-africa",
+    "coverUrl": "/images/work/ilw-2026-tshirt.jpg",
+    "coverAlt": "A man in a Literacy Week 2026 T-shirt at an exhibition table, with officials in the background",
+    "gallery": [
+      {
+        "url": "/images/work/ilw-2026-dvv-booth.jpg",
+        "alt": "DVV International staff speaking at the organisation’s exhibition booth",
+        "caption": "DVV International’s exhibition booth, Dar es Salaam, 17 September 2026."
+      },
+      {
+        "url": "/images/work/ilw-2026-symposium.jpg",
+        "alt": "A speaker at a lectern in front of the 2026 symposium backdrop, with a panel seated alongside",
+        "caption": "National symposium for International Literacy Day and Adult Education Week 2026."
+      }
+    ],
+    "featured": false
+  },
+  {
+    "_id": "cs-newsletter-analytics",
+    "title": "Stakeholder Newsletter and Web Analytics",
+    "slug": "dvv-stakeholder-newsletter-analytics",
+    "category": "Network communications",
+    "client": "DVV International East Africa",
+    "year": 2026,
+    "role": "Advocacy and Communication Officer",
+    "services": [
+      "Newsletter",
+      "Analytics",
+      "Reporting"
+    ],
+    "techStack": [
+      "Google Analytics"
+    ],
+    "description": "A partner newsletter that turns a quarter of programme work in Tanzania and Uganda into short, linked stories, backed by regular website analytics for DVV International and MOJA.",
+    "fullDescription": "DVV International’s East Africa office works with ministries, local governments, training bodies and NGOs in Tanzania and Uganda. Its partners need to know what the programme is doing without reading every report.",
+    "challenge": "A quarter’s work spans policy agreements, workshops, field visits and learner stories, in two countries. The newsletter had to be scannable in a few minutes, and each item had to lead somewhere: a full article, report or film.",
+    "approach": "• Structured the third edition around a clear arc: partnership news first, then field updates, then one learner’s story.\n• Kept each item to a headline, two or three sentences and one link.\n• Covered the Uganda–Tanzania peer-learning visit, a new MoU with Uganda’s Ministry of Gender, Labour and Social Development, a three-day Recognition of Prior Learning workshop, and a multi-sector stakeholder workshop.\n• Linked the newsletter to longer content: the Ruvu JKT documentary and a feature on how the centre became self-sustaining.\n• Monitored the DVV International and MOJA websites in Google Analytics.",
+    "outcome": "One email gave partners a single route into the quarter’s work, with each item leading to a full story, report or film.",
+    "deliverables": [
+      "Third edition of the DVV International East Africa newsletter (HTML email, 2026)",
+      "Feature: “The invisible architecture: how Ruvu JKT built a self-sustaining Community Learning Centre”",
+      "Website analytics monitoring for DVV International and MOJA"
+    ],
+    "featured": false
+  },
+  {
     "_id": "local-pt-003",
     "title": "MARCA LUNA",
     "slug": "marca-luna-editorial-photographer-portfolio",
-    "category": "Web design",
+    "category": "Design lab",
     "client": "Personal concept",
     "description": "An editorial photography portfolio with cinematic interactions and a content-managed gallery.",
     "fullDescription": "A personal portfolio concept for a photographer, exploring how interaction, pacing, and image-led layouts can give creative work more atmosphere.",
     "role": "Designer and developer",
-    "services": ["Web design", "Interaction design"],
-    "techStack": ["Next.js", "TypeScript", "Sanity"],
+    "services": [
+      "Web design",
+      "Interaction design"
+    ],
+    "techStack": [
+      "Next.js",
+      "TypeScript",
+      "Sanity"
+    ],
     "challenge": "Many creative portfolios are flat and dated, so the work loses atmosphere and clients move on.",
     "approach": "Turning a photography portfolio into a cinematic digital gallery rather than a simple image grid.",
     "liveUrl": "https://marc-luna-portfolio-pi.vercel.app",
     "githubUrl": "https://github.com/jkidune/marc-luna-portfolio",
-    "featured": true
+    "featured": false
   },
   {
     "_id": "local-pt-004",
     "title": "Solura",
     "slug": "solura-clean-energy-website",
-    "category": "Web design",
+    "category": "Design lab",
     "client": "Personal project · Clean energy",
     "description": "A Framer website exploring a clearer, more human way to communicate clean-energy services.",
     "fullDescription": "A personal clean-energy website project, combining service information, case studies, and a consultation journey in a responsive Framer build.",
     "role": "Framer designer / website designer",
-    "services": ["Web design", "Content strategy"],
-    "techStack": ["Framer", "CMS"],
+    "services": [
+      "Web design",
+      "Content strategy"
+    ],
+    "techStack": [
+      "Framer",
+      "CMS"
+    ],
     "challenge": "The site needed to explain solar products, build confidence in an emerging service, and guide visitors toward consultation.",
     "approach": "Making clean-energy technology feel human, understandable, and ready for action.",
     "liveUrl": "https://solura.framer.website",
-    "featured": true
+    "featured": false
   },
   {
     "_id": "local-pt-008",
     "title": "EarthHarvest Alliance",
     "slug": "earthharvest-alliance-climate-action-concept",
-    "category": "UI/UX design",
+    "category": "Design lab",
     "client": "Concept · Climate & agriculture",
     "description": "A nonprofit website concept built around impact stories, community, and a clearer donor journey.",
     "fullDescription": "A concept and high-fidelity prototype for a climate and agriculture nonprofit. This is a design exploration, not a launched website.",
     "role": "UI/UX designer",
-    "services": ["UI/UX design", "Visual systems"],
-    "techStack": ["Figma", "Adobe Suite"],
+    "services": [
+      "UI/UX design",
+      "Visual systems"
+    ],
+    "techStack": [
+      "Figma",
+      "Adobe Suite"
+    ],
     "challenge": "A climate and agriculture nonprofit needed a clearer, more compelling way to communicate impact and motivate donors and partners.",
     "approach": "Moving impact stories from dense text into a donor- and community-centred digital experience.",
     "liveUrl": "https://contra.com/p/3qrU6OBk-earth-harvest-alliance-ui-ux-website-design",
-    "featured": true
+    "featured": false
   },
   {
     "_id": "local-pt-006",
     "title": "Momentum Coach",
     "slug": "momentum-coach-landing-page",
-    "category": "Web design",
+    "category": "Design lab",
     "client": "Personal project · Coaching",
     "description": "A focused landing-page concept that connects visitor questions with a clear consultation journey.",
     "fullDescription": "A personal coaching website project exploring offer positioning, content hierarchy, wireframes, and a logical booking flow.",
     "role": "Designer and developer",
-    "services": ["Landing page", "Content hierarchy"],
-    "techStack": ["Figma", "Adobe Photoshop", "Framer"],
+    "services": [
+      "Landing page",
+      "Content hierarchy"
+    ],
+    "techStack": [
+      "Figma",
+      "Adobe Photoshop",
+      "Framer"
+    ],
     "challenge": "Help busy professionals quickly understand the offer, trust the coach, and book a consultation.",
     "approach": "Designing a conversion page around real visitor questions, not just a polished layout.",
     "liveUrl": "https://contra.com/p/6XB6gbX6-momentum-coach-website-development",
@@ -68,13 +375,19 @@
     "_id": "local-pt-007",
     "title": "Interior Designers",
     "slug": "interior-designers-framer-template",
-    "category": "Templates",
+    "category": "Design lab",
     "client": "Personal product · Framer template",
     "description": "A reusable portfolio template for interior designers, with flexible layouts and CMS collections.",
     "fullDescription": "A personal Framer template designed to help interior designers present their projects, services, and writing without starting from zero.",
     "role": "Template designer and Framer builder",
-    "services": ["Template design", "CMS"],
-    "techStack": ["Figma", "Framer"],
+    "services": [
+      "Template design",
+      "CMS"
+    ],
+    "techStack": [
+      "Figma",
+      "Framer"
+    ],
     "challenge": "Give interior designers an easy, customisable way to showcase work, services, and writing without starting from zero.",
     "approach": "Creating a reusable portfolio system with two CMS collections and flexible visual styling.",
     "liveUrl": "https://contra.com/p/6o77FoL6-free-framer-template-for-interior-designers",
