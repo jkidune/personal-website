@@ -302,7 +302,9 @@
     "approach": "Turning a photography portfolio into a cinematic digital gallery rather than a simple image grid.",
     "liveUrl": "https://marc-luna-portfolio-pi.vercel.app",
     "githubUrl": "https://github.com/jkidune/marc-luna-portfolio",
-    "featured": false
+    "featured": false,
+    "coverUrl": "/images/work/design-lab-marca-luna.jpg",
+    "coverAlt": "Illustration: a paper crescent moon resting on a lavender film ribbon"
   },
   {
     "_id": "local-pt-004",
@@ -324,7 +326,9 @@
     "challenge": "The site needed to explain solar products, build confidence in an emerging service, and guide visitors toward consultation.",
     "approach": "Making clean-energy technology feel human, understandable, and ready for action.",
     "liveUrl": "https://solura.framer.website",
-    "featured": false
+    "featured": false,
+    "coverUrl": "/images/work/design-lab-solura.jpg",
+    "coverAlt": "Illustration: an amber sphere among curved white panels"
   },
   {
     "_id": "local-pt-008",
@@ -346,7 +350,9 @@
     "challenge": "A climate and agriculture nonprofit needed a clearer, more compelling way to communicate impact and motivate donors and partners.",
     "approach": "Moving impact stories from dense text into a donor- and community-centred digital experience.",
     "liveUrl": "https://contra.com/p/3qrU6OBk-earth-harvest-alliance-ui-ux-website-design",
-    "featured": false
+    "featured": false,
+    "coverUrl": "/images/work/design-lab-earthharvest-alliance.jpg",
+    "coverAlt": "Illustration: a seedling growing from layered bands of soil"
   },
   {
     "_id": "local-pt-006",
@@ -369,7 +375,9 @@
     "challenge": "Help busy professionals quickly understand the offer, trust the coach, and book a consultation.",
     "approach": "Designing a conversion page around real visitor questions, not just a polished layout.",
     "liveUrl": "https://contra.com/p/6XB6gbX6-momentum-coach-website-development",
-    "featured": false
+    "featured": false,
+    "coverUrl": "/images/work/design-lab-momentum-coach.jpg",
+    "coverAlt": "Illustration: three spheres growing in size up a curved ramp"
   },
   {
     "_id": "local-pt-007",
@@ -391,6 +399,8 @@
     "challenge": "Give interior designers an easy, customisable way to showcase work, services, and writing without starting from zero.",
     "approach": "Creating a reusable portfolio system with two CMS collections and flexible visual styling.",
     "liveUrl": "https://contra.com/p/6o77FoL6-free-framer-template-for-interior-designers",
-    "featured": false
+    "featured": false,
+    "coverUrl": "/images/work/design-lab-interior-designers.jpg",
+    "coverAlt": "Illustration: a calm room with an arched doorway, a curved sofa and a round table"
   }
 ]
