@@ -1,15 +1,14 @@
 export const profile = {
   name: "JOSEPH MASONDA",
-  role: "Senior Communication Specialist",
+  role: "Development Communications Specialist",
   location: "Dar es Salaam, Tanzania",
   email: "kidunejoseph91@gmail.com",
   phone: "+255 719 906 205",
   summary:
-    "Strategic Senior Communication Specialist with 7+ years of experience delivering visibility and advocacy for donor-funded programmes. Joseph combines conservation knowledge, digital design, multimedia storytelling, and communication strategy to translate complex environmental and social themes into clear public-facing work.",
+    "Development communications specialist with eight years of experience in visibility, advocacy and media for donor-funded programmes. Joseph turns research and policy on adult learning and education into campaigns, documentaries, explainer films and digital content for audiences in Tanzania, Uganda and across Africa.",
   shortLine:
-    "Strategic communications, digital design, and conservation storytelling from Dar es Salaam.",
+    "Development communications, film and design from Dar es Salaam.",
   portfolioLinks: [
-    { label: "Portfolio", href: "https://bento.me/joseph-masonda" },
     { label: "Set Page", href: "https://set.page/josephmasonda/" },
     { label: "Medium", href: "https://medium.com/@kidunejoseph91" },
   ],
@@ -23,13 +22,13 @@ export const profile = {
 
 export const experience = [
   {
-    organization: "African Continental Project (ACP) / MOJA Platform",
-    role: "East Africa Communication Manager",
+    organization: "DVV International African Continental Project (ACP) / MOJA Africa",
+    role: "Communications Coordinator (Remote)",
     period: "January 2024 - Present",
   },
   {
     organization: "DVV International",
-    role: "Advocacy and Communication Manager",
+    role: "Advocacy and Communication Officer",
     period: "January 2024 - Present",
   },
   {
@@ -42,18 +41,22 @@ export const experience = [
 export const capabilities = [
   "Communication Strategy",
   "Advocacy Campaigns",
-  "Digital Marketing",
-  "Website Design",
-  "UI/UX Design",
+  "Research to Content",
+  "Media Outreach",
+  "Documentary & Film",
+  "Explainer Animation",
   "Content Strategy",
-  "Multimedia Production",
-  "Knowledge Management",
   "Event Communications",
-  "Environmental Storytelling",
+  "Knowledge Management",
+  "Web & UI Design",
 ];
 
 export const tools = [
   "Adobe Creative Suite",
+  "After Effects",
+  "Figma",
+  "Remotion",
+  "Google Analytics",
   "Canva",
   "InDesign",
   "Photoshop",

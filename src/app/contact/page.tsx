@@ -6,11 +6,11 @@ import PageHeader from "@/components/PageHeader";
 import Icon from "@/components/Icon";
 const projectTypes = [
   "Communication strategy",
-  "Website design",
-  "Content strategy",
-  "Digital marketing",
-  "Campaign design",
-  "UI/UX design",
+  "Advocacy or campaign",
+  "Explainer film or documentary",
+  "Research to content",
+  "Website or digital design",
+  "Job opportunity",
   "Other",
 ];
 export default function ContactPage() {
@@ -53,8 +53,8 @@ export default function ContactPage() {
         <aside className="card contact-intro">
           <h2>Say hello.</h2>
           <p>
-            From communication strategies to digital experiences, I’m open to
-            thoughtful collaborations.
+            From advocacy campaigns to explainer films, I’m open to work that
+            helps research and programmes reach the people they serve.
           </p>
           <div className="contact-info">
             <div>

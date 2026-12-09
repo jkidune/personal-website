@@ -4,7 +4,11 @@ import Link from "next/link";
 import { capabilities, experience, profile, tools } from "@/lib/profile";
 import PageHeader from "@/components/PageHeader";
 import Icon from "@/components/Icon";
-export const metadata: Metadata = { title: "About me" };
+export const metadata: Metadata = {
+  title: "About me",
+  description:
+    "Joseph Masonda: Advocacy and Communication Officer at DVV International East Africa and Communications Coordinator for MOJA Africa, based in Dar es Salaam.",
+};
 export default function AboutPage() {
   return (
     <main className="page">
@@ -27,13 +31,14 @@ export default function AboutPage() {
           <h2>Strategy with a storyteller’s eye.</h2>
           <p>{profile.summary}</p>
           <p>
-            My work spans donor-funded programmes, advocacy campaigns, knowledge
-            sharing, digital platforms, and multimedia production.
+            My work spans adult learning and education programmes, advocacy
+            campaigns, media outreach, documentary film and digital platforms,
+            for DVV International East Africa and the MOJA Africa network.
           </p>
           <p>
             A foundation in Wildlife Management and postgraduate study in Mass
-            Communication and Journalism inform how I connect environmental and
-            social issues with the people who matter.
+            Communication and Journalism shape how I connect technical and
+            social issues with the people who need to hear about them.
           </p>
           <Link href="/contact" className="button button-dark">
             Let’s work together

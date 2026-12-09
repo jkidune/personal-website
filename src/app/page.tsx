@@ -16,7 +16,7 @@ export default async function Home() {
     <main className="page home-page">
       <header className="overview-bar">
         <span>
-          <span className="small-star">✳</span> A little corner of my world
+          <span className="small-star">✳</span> Have a project or role in mind? Book a 30-minute call.
         </span>
         <a
           href="https://calendly.com/kidunejoseph91/30min"
@@ -44,15 +44,16 @@ export default async function Home() {
             </div>
           </div>
           <h2>
-            Clear strategy.
+            Research and policy,
             <br />
-            Thoughtful design.
+            turned into stories
             <br />
-            <span>Stories that connect.</span>
+            <span>people act on.</span>
           </h2>
           <p className="intro-description">
-            I help ideas find their voice through strategic communications,
-            digital design, and meaningful storytelling.
+            Development communications from the Global South: campaigns,
+            media, film and design for adult learning, education and civil
+            society across Africa.
           </p>
           <Link href="/contact" className="button button-dark">
             <Icon name="chat" width="18" height="18" />
@@ -62,20 +63,24 @@ export default async function Home() {
           <div className="intro-tags">
             <span>
               <Icon name="globe" />
-              Digital design
+              Development communications
+            </span>
+            <span>
+              <Icon name="article" />
+              Research to content
+            </span>
+            <span>
+              <Icon name="chat" />
+              Campaigns & media
             </span>
             <span>
               <Icon name="pen" />
-              Storytelling
-            </span>
-            <span>
-              <Icon name="spark" />
-              Strategy
+              Film & design
             </span>
           </div>
           <div className="intro-foot">
             <span>Based in Dar es Salaam, TZ</span>
-            <span>Creating since 2018</span>
+            <span>In communications since 2018</span>
           </div>
         </div>
         <div className="intro-art">
@@ -110,20 +115,20 @@ export default async function Home() {
       </section>
       <div className="at-a-glance">
         <div>
-          <Icon name="briefcase" />
-          <strong>7+ years</strong>
-          <span>of creative practice</span>
+          <Icon name="work" />
+          <strong>9 films</strong>
+          <span>documentaries and explainers</span>
         </div>
         <div>
-          <Icon name="globe" />
-          <strong>Strategy + storytelling</strong>
-          <span>across programmes & brands</span>
+          <Icon name="briefcase" />
+          <strong>8 years</strong>
+          <span>in development communications, since 2018</span>
         </div>
         <Link href="/archive">
           <Icon name="article" />
-          <strong>{articles.length} stories</strong>
+          <strong>{articles.length} articles</strong>
           <span>
-            from my notebook <Icon name="arrow" width="15" height="15" />
+            published writing <Icon name="arrow" width="15" height="15" />
           </span>
         </Link>
       </div>
@@ -133,7 +138,7 @@ export default async function Home() {
             <p className="eyebrow">The portfolio</p>
             <h2>
               Selected projects
-              <span className="count-badge">{projects.length}</span>
+              <span className="count-badge">{featured.length}</span>
             </h2>
           </div>
           <Link href="/work" className="text-link">
@@ -154,25 +159,17 @@ export default async function Home() {
                 ? "The project collection is temporarily unavailable."
                 : "More work is on the way."}
             </h3>
-            <p>
-              Explore my creative work on Bento, or get in touch to discuss a
-              project.
-            </p>
-            <a
-              className="button button-light"
-              href="https://bento.me/joseph-masonda"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Explore portfolio <Icon name="arrow" />
-            </a>
+            <p>Get in touch to see examples of my work.</p>
+            <Link className="button button-light" href="/contact">
+              Get in touch <Icon name="arrow" />
+            </Link>
           </div>
         )}
       </section>
       <section className="section-block">
         <div className="section-heading">
           <div>
-            <p className="eyebrow">From the notebook</p>
+            <p className="eyebrow">Selected writing</p>
             <h2>Writing & ideas</h2>
           </div>
           <Link href="/archive" className="text-link">
@@ -190,8 +187,8 @@ export default async function Home() {
           <Icon name="chat" width="28" height="28" />
         </span>
         <div>
-          <h2>Have something in mind?</h2>
-          <p>Let’s turn your next idea into something meaningful.</p>
+          <h2>Have research that needs an audience?</h2>
+          <p>Let’s plan how to get it to the people who need it.</p>
         </div>
         <Link href="/contact" className="button button-dark">
           Let’s talk <Icon name="arrow" />

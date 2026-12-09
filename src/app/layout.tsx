@@ -5,11 +5,11 @@ import SiteShell from "@/components/SiteShell";
 export const metadata: Metadata = {
   metadataBase: new URL("https://josephmasonda.qzz.io"),
   title: {
-    default: "Joseph Masonda — Communications & Digital Design",
+    default: "Joseph Masonda — Development Communications",
     template: "%s | Joseph Masonda",
   },
   description:
-    "Strategic communications, digital design, and stories that connect people. Explore the work and ideas of Joseph Masonda, based in Dar es Salaam, Tanzania.",
+    "Joseph Masonda is a development communications specialist in Dar es Salaam, Tanzania. He turns research and policy on adult learning and education into campaigns, films and stories across Africa.",
   icons: { icon: "/favicon.ico", apple: "/apple-touch-icon.png" },
 };
 export default function RootLayout({
