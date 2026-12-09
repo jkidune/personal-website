@@ -22,10 +22,9 @@
   "featured": false,
   "status": "published",
   "coverImage": {
-    "src": null,
-    "alt": "",
-    "credit": null,
-    "note": "Add a locally hosted cover image before publishing."
+    "src": "/images/articles/cardamom-farming.webp",
+    "alt": "A farmer harvests fresh green cardamom pods by hand into a woven basket in a rain-dappled tropical grove.",
+    "credit": "AI-generated editorial artwork"
   },
   "content": [
     {

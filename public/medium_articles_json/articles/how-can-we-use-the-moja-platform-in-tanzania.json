@@ -23,10 +23,9 @@
   "featured": false,
   "status": "published",
   "coverImage": {
-    "src": null,
-    "alt": "",
-    "credit": null,
-    "note": "Add a locally hosted cover image before publishing."
+    "src": "/images/articles/moja-platform-tanzania.webp",
+    "alt": "A layered paper map of Africa connects illustrated people, books, audio stories and landscapes through violet threads centered on Tanzania.",
+    "credit": "AI-generated editorial artwork"
   },
   "content": [
     {

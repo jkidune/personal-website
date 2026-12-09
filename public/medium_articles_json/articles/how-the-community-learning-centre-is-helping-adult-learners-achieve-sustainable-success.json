@@ -23,10 +23,9 @@
   "featured": true,
   "status": "published",
   "coverImage": {
-    "src": null,
-    "alt": "",
-    "credit": null,
-    "note": "Add a locally hosted cover image before publishing."
+    "src": "/images/articles/community-learning-centre.webp",
+    "alt": "Adult learners gather around notebooks in an open-air Tanzanian learning space beside seedlings and a thriving ecological garden.",
+    "credit": "AI-generated editorial artwork"
   },
   "content": [
     {

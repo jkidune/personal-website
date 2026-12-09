@@ -22,10 +22,9 @@
   "featured": false,
   "status": "published",
   "coverImage": {
-    "src": null,
-    "alt": "",
-    "credit": null,
-    "note": "Add a locally hosted cover image before publishing."
+    "src": "/images/articles/ai-business-beginners.webp",
+    "alt": "A small market stall connects through simple violet digital tools to ascending wooden steps, growing plants and stacked coins.",
+    "credit": "AI-generated editorial artwork"
   },
   "content": [
     {

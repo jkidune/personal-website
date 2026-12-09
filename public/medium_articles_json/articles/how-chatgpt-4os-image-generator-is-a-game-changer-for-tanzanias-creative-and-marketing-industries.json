@@ -23,10 +23,9 @@
   "featured": true,
   "status": "published",
   "coverImage": {
-    "src": null,
-    "alt": "",
-    "credit": null,
-    "note": "Add a locally hosted cover image before publishing."
+    "src": "/images/articles/chatgpt-image-generator-tanzania.webp",
+    "alt": "A violet prism projects a ribbon of colorful Tanzanian creative imagery, packaging and outdoor advertising from a blank sketchbook.",
+    "credit": "AI-generated editorial artwork"
   },
   "content": [
     {

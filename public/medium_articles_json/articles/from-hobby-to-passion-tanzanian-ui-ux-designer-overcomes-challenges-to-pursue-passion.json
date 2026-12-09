@@ -22,10 +22,9 @@
   "featured": false,
   "status": "published",
   "coverImage": {
-    "src": null,
-    "alt": "",
-    "credit": null,
-    "note": "Add a locally hosted cover image before publishing."
+    "src": "/images/articles/ui-ux-design-passion.webp",
+    "alt": "Hand-drawn mobile wireframes follow a layered paper path toward a polished blank phone prototype on a warm designer's desk.",
+    "credit": "AI-generated editorial artwork"
   },
   "content": [
     {

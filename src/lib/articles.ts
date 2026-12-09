@@ -40,7 +40,17 @@ const loadPublishedArticles = unstable_cache(
       );
 
       for (const article of cmsArticles) {
-        articlesBySlug.set(article.slug, toWebsiteArticle(article));
+        const localArticle = articlesBySlug.get(article.slug);
+        const websiteArticle = toWebsiteArticle(article);
+
+        // Keep the local editorial artwork when the CMS record has no uploaded cover.
+        // This lets text continue to be managed in Sanity without replacing the
+        // curated, repository-hosted cover for the same story.
+        if (!websiteArticle.coverImage?.src && localArticle?.coverImage?.src) {
+          websiteArticle.coverImage = localArticle.coverImage;
+        }
+
+        articlesBySlug.set(article.slug, websiteArticle);
       }
 
       return [...articlesBySlug.values()].sort(
