@@ -10,9 +10,26 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const { projects } = await getProjects();
   const project = projects.find((p) => p.slug === slug);
+  const cover = project?.coverUrl;
   return {
     title: project?.title || "Project",
     description: project?.description,
+    openGraph: cover
+      ? {
+          type: "article",
+          title: project?.title,
+          description: project?.description,
+          images: [{ url: cover, alt: project?.coverAlt || project?.title }],
+        }
+      : undefined,
+    twitter: cover
+      ? {
+          card: "summary_large_image",
+          title: project?.title,
+          description: project?.description,
+          images: [cover],
+        }
+      : undefined,
   };
 }
 export default async function ProjectPage({ params }: Props) {
@@ -84,6 +101,17 @@ export default async function ProjectPage({ params }: Props) {
           />
         )}
       </div>
+      {Boolean(project.highlights?.length) && (
+        <div className="at-a-glance detail-highlights" aria-label="Key results">
+          {project.highlights?.map((item) => (
+            <div key={`${item.value}-${item.label}`}>
+              <Icon name="work" />
+              <strong>{item.value}</strong>
+              <span>{item.label}</span>
+            </div>
+          ))}
+        </div>
+      )}
       <div className="detail-layout">
         <div className="card detail-notes">
           {project.fullDescription && (
@@ -101,7 +129,7 @@ export default async function ProjectPage({ params }: Props) {
             .map(([label, value]) => (
               <section key={label}>
                 <h2>{label}</h2>
-                <p>{value}</p>
+                <RichText text={value} />
               </section>
             ))}
           {Boolean(project.deliverables?.length) && (
@@ -211,6 +239,30 @@ export default async function ProjectPage({ params }: Props) {
         </section>
       )}
     </main>
+  );
+}
+
+// Lines starting with "• " become a real list; other lines stay as paragraphs.
+function RichText({ text }: { text?: string }) {
+  if (!text) return null;
+  const lines = text.split("\n").map((line) => line.trim()).filter(Boolean);
+  const intro = lines.filter((line) => !line.startsWith("•"));
+  const bullets = lines
+    .filter((line) => line.startsWith("•"))
+    .map((line) => line.replace(/^•\s*/, ""));
+  return (
+    <>
+      {intro.map((line) => (
+        <p key={line}>{line}</p>
+      ))}
+      {bullets.length > 0 && (
+        <ul>
+          {bullets.map((line) => (
+            <li key={line}>{line}</li>
+          ))}
+        </ul>
+      )}
+    </>
   );
 }
 
