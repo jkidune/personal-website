@@ -2197,3 +2197,17 @@ a.art-panel:hover img {
     padding: 8px 18px;
   }
 }
+
+/* Key-results strip on case-study pages: reuses the homepage at-a-glance style. */
+.detail-highlights {
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  margin-bottom: 24px;
+}
+@media (max-width: 959px) {
+  .detail-highlights {
+    grid-template-columns: 1fr 1fr;
+  }
+  .detail-highlights > :nth-child(2) {
+    display: grid;
+  }
+}

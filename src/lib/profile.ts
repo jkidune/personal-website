@@ -27,8 +27,8 @@ export const experience = [
     period: "January 2024 - Present",
   },
   {
-    organization: "DVV International",
-    role: "Advocacy and Communication Manager",
+    organization: "DVV International, East and Horn of Africa Regional Office",
+    role: "Advocacy and Communication Officer",
     period: "January 2024 - Present",
   },
   {

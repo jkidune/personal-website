@@ -7,7 +7,7 @@ import Icon from "@/components/Icon";
 export const metadata: Metadata = {
   title: "About me",
   description:
-    "Joseph Masonda: Advocacy and Communication Manager at DVV International and East Africa Communication Manager for the MOJA platform (African Continental Project), based in Dar es Salaam.",
+    "Joseph Masonda: Advocacy and Communication Officer at DVV International and East Africa Communication Manager for the MOJA platform (DVV International’s African Continental Project), based in Dar es Salaam.",
 };
 export default function AboutPage() {
   return (
@@ -36,9 +36,10 @@ export default function AboutPage() {
             for DVV International East Africa and the MOJA Africa network.
           </p>
           <p>
-            A foundation in Wildlife Management and postgraduate study in Mass
-            Communication and Journalism shape how I connect technical and
-            social issues with the people who need to hear about them.
+            I hold a Postgraduate Diploma in Mass Communication and Journalism
+            from the University of Dar es Salaam (2026). An earlier foundation
+            in Wildlife Management shapes how I connect technical and social
+            issues with the people who need to hear about them.
           </p>
           <Link href="/contact" className="button button-dark">
             Let’s work together

@@ -23,6 +23,8 @@ export type Project = {
   approach?: string;
   deliverables?: Array<string | { label: string; url?: string }>;
   outcome?: string;
+  /** Key results shown as a strip under the cover, e.g. { value: "18", label: "journalists trained" } */
+  highlights?: Array<{ value: string; label: string }>;
   gallery?: Array<{
     url?: string;
     alt?: string;
