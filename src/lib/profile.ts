@@ -80,4 +80,5 @@ export const tools = [
   "Mailchimp",
   "MailerLite",
   "Gemini AI",
+  "ElevenLabs",
 ];

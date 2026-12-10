@@ -36,10 +36,11 @@ export default function AboutPage() {
             for DVV International East Africa and the MOJA Africa network.
           </p>
           <p>
-            I hold a Postgraduate Diploma in Mass Communication and Journalism
-            from the University of Dar es Salaam (2026). An earlier foundation
-            in Wildlife Management shapes how I connect technical and social
-            issues with the people who need to hear about them.
+            I hold a BSc in Wildlife Management from Sokoine University of
+            Agriculture (2018) and a Postgraduate Diploma in Mass Communication
+            and Journalism from the University of Dar es Salaam (2026). The
+            science background shapes how I connect technical and social issues
+            with the people who need to hear about them.
           </p>
           <Link href="/contact" className="button button-dark">
             Let’s work together

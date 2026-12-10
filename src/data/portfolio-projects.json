@@ -21,7 +21,7 @@
     "description": "A 45-second animated film that turns a dense UNESCO definition of “informal learning” into a question any adult can answer. It is the first of 100 planned films for MOJA’s pan-African adult-education glossary.",
     "fullDescription": "MOJA is a free online platform for adult learning and education (ALE) professionals in Africa, in English and French. It went live on 25 March 2021 and is part of DVV International’s African Continental Project, run from Cape Town since 2023. Its ALE glossary defines core terms drawn from UNESCO’s sixth Global Report on Adult Learning and Education (GRALE 6), and asks practitioners whether each definition works in their own context.",
     "challenge": "Glossary definitions are written for researchers, not for community facilitators or the public. The UNESCO definition of informal learning is two sentences of policy language: “intentional or deliberate but… not institutionalized”. The terms also mean different things in different places. MOJA needed the glossary to start conversations across a continent of 54 countries and many languages, not sit as a reference page.",
-    "approach": "• Wrote the script and animated the film myself.\n• Started from the viewer’s own experience: “Who taught you to cook? To fix a bike? To bargain at the market?”\n• Reduced the definition to one idea: learning you set out to do, with no institution behind it.\n• Added one African data point, checked against its source: formal training reaches about six in every hundred young workers in Africa (ILO Working Paper 49).\n• Showed how the meaning shifts by context, contrasting UNESCO’s “deliberate” with the European (Cedefop) view that it can be unplanned.\n• Closed with a call to action that sends viewers back to MOJA to add their own definition.\n• Designed it vertical (9:16) for mobile and social, in MOJA’s brand colours, with every claim sourced in the script. The voiceover is AI-generated (ElevenLabs) from my script.\n• Turned the method into a training package (presentation, notes, toolkit and worked example). I delivered it to stakeholders on 13 August 2026, during the three-day Advocacy Training on Advancing Adult and Non-Formal Education (ANFE) in Dar es Salaam.",
+    "approach": "• Wrote the script and animated the film myself.\n• Started from the viewer’s own experience: “Who taught you to cook? To fix a bike? To bargain at the market?”\n• Reduced the definition to one idea: learning you set out to do, with no institution behind it.\n• Added one African data point, checked against its source: formal training reaches about six in every hundred young workers in Africa (ILO Working Paper 49).\n• Showed how the meaning shifts by context, contrasting UNESCO’s “deliberate” with the European (Cedefop) view that it can be unplanned.\n• Closed with a call to action that sends viewers back to MOJA to add their own definition.\n• Designed it vertical (9:16) for mobile and social, in MOJA’s brand colours, with every claim sourced in the script. The voiceover is AI-generated with ElevenLabs from my script: I choose the tool for the job, from Remotion code to AI voice.\n• Turned the method into a training package (presentation, notes, toolkit and worked example). I delivered it to stakeholders on 13 August 2026, during the three-day Advocacy Training on Advancing Adult and Non-Formal Education (ANFE) in Dar es Salaam.",
     "outcome": "Published on LinkedIn and on the MOJA platform. “Informal Learning” is the first of 100 planned glossary films. It gives MOJA a repeatable format: one term, one question, one sourced fact, one invitation to respond. The training package means partners can produce the next films without starting from scratch.",
     "deliverables": [
       {
@@ -210,6 +210,9 @@
         "value": "26 regions",
         "label": "represented at the national commemoration"
       }
+    ],
+    "techStack": [
+      "Adobe InDesign"
     ]
   },
   {
@@ -324,6 +327,9 @@
         "value": "184 councils",
         "label": "at the national commemoration"
       }
+    ],
+    "techStack": [
+      "Adobe Illustrator"
     ]
   },
   {
@@ -340,13 +346,14 @@
       "Reporting"
     ],
     "techStack": [
+      "MailerLite",
       "Google Analytics"
     ],
-    "description": "A partner newsletter that turns a quarter of programme work in Tanzania and Uganda into short, linked stories, backed by regular website analytics for DVV International and MOJA.",
+    "description": "A partner newsletter that turns a quarter of programme work in Tanzania and Uganda into short, linked stories, measured with campaign analytics and website data, and improved from what the numbers show.",
     "fullDescription": "DVV International’s East Africa office works with ministries, local governments, training bodies and NGOs in Tanzania and Uganda. Its partners need to know what the programme is doing without reading every report.",
     "challenge": "A quarter’s work spans policy agreements, workshops, field visits and learner stories, in two countries. The newsletter had to be scannable in a few minutes, and each item had to lead somewhere: a full article, report or film.",
-    "approach": "• Structured the third edition around a clear arc: partnership news first, then field updates, then one learner’s story.\n• Kept each item to a headline, two or three sentences and one link.\n• Covered the Uganda–Tanzania peer-learning visit, a new MoU with Uganda’s Ministry of Gender, Labour and Social Development, a three-day Recognition of Prior Learning workshop, and a multi-sector stakeholder workshop.\n• Linked the newsletter to longer content: the Ruvu JKT documentary and a feature on how the centre became self-sustaining.\n• Monitored the DVV International and MOJA websites in Google Analytics.",
-    "outcome": "One email gave partners a single route into the quarter’s work, with each item leading to a full story, report or film.",
+    "approach": "• Structured the third edition (July 2026) around a clear arc: partnership news first, then field updates, then one learner’s story.\n• Kept each item to a headline, two or three sentences and one link.\n• Covered the Uganda–Tanzania peer-learning visit, a new MoU with Uganda’s Ministry of Gender, Labour and Social Development, a three-day Recognition of Prior Learning workshop, and a multi-sector stakeholder workshop.\n• Linked the newsletter to longer content: the Ruvu JKT documentary and a feature on how the centre became self-sustaining.\n• Sent it through MailerLite and tracked opens, clicks, bounces and reading environment.\n• Monitored the DVV International and MOJA websites in Google Analytics.",
+    "outcome": "Sent on 3 July 2026 to 145 partners. 53 opened it (36.6%), with no unsubscribes and no spam complaints. Clicks were low (3), and the Uganda–Tanzania peer-learning story drew the most. 86% read it in webmail.\n• Recommendation: lead with field stories, which drew the clicks, and give each edition one clear call to action near the top.\n• Recommendation: clean the list before the next send, since 14 addresses (9.7%) soft-bounced.\n• Recommendation: keep the layout simple and webmail-friendly, since that is where almost everyone reads.",
     "deliverables": [
       "Third edition of the DVV International East Africa newsletter (HTML email, 2026)",
       "Feature: “The invisible architecture: how Ruvu JKT built a self-sustaining Community Learning Centre”",
@@ -354,7 +361,91 @@
     ],
     "featured": false,
     "coverUrl": "/images/work/newsletter-cover.jpg",
-    "coverAlt": "Three sections of the DVV International East Africa newsletter, third edition: the welcome, the Uganda–Tanzania peer-learning visit, and the RPL and stakeholder workshops"
+    "coverAlt": "Three sections of the DVV International East Africa newsletter, third edition: the welcome, the Uganda–Tanzania peer-learning visit, and the RPL and stakeholder workshops",
+    "highlights": [
+      {
+        "value": "36.6% open rate",
+        "label": "53 of 145 partners"
+      },
+      {
+        "value": "0 unsubscribes",
+        "label": "and no spam complaints"
+      },
+      {
+        "value": "3 recommendations",
+        "label": "for the next edition, from the data"
+      }
+    ]
+  },
+  {
+    "_id": "cs-social-media",
+    "title": "Social Media Design: One Moment, Many Brands",
+    "slug": "social-media-design-education-health",
+    "category": "Social media & design",
+    "client": "DVV International East Africa · Creative Explorers Preschool · Medikea",
+    "year": 2026,
+    "role": "Designer (DVV International in-house; Creative Explorers and Medikea through Barons Digital)",
+    "services": [
+      "Social media design",
+      "Campaigns",
+      "Brand adaptation"
+    ],
+    "techStack": [
+      "Adobe Photoshop",
+      "Adobe Illustrator",
+      "Canva"
+    ],
+    "description": "Campaign-ready social posts for an international NGO, a preschool and a health app: built for the feed, in English and Swahili, and adapted to each brand’s voice.",
+    "fullDescription": "Alongside programme communications at DVV International, I design social content for education and health clients through Barons Digital, my creative studio in Dar es Salaam. The posts here cover a national commemoration, a school admissions campaign and a child-health offer for the Day of the African Child.",
+    "challenge": "A social post gets about a second of attention in a crowded feed. Each one has to carry the brand, the moment and the action people should take, and still read on a phone. When several organisations mark the same day, each still needs to sound like itself.",
+    "approach": "• One moment, two brand voices. For Nyerere Day (14 October), I designed a calm, institutional post for DVV International, linking Mwalimu Nyerere’s vision to education that empowers people to shape their own development, and a bright, playful version for Creative Explorers Preschool. Same portrait treatment, two different brand systems.\n• Built for action. The Creative Explorers admissions poster leads with the message, then gives parents the three facts they need: start date (31 August), ages 2–5 and location (Makongo Juu, Dar es Salaam), with phone numbers at the bottom.\n• Wrote in the audience’s language. For Medikea’s nutrition and growth programme on the Day of the African Child, the copy is in Swahili, with clear prices and free consultations on 13–14 June.\n• Kept every post inside the client’s brand: logos, colours, type and partner logos where needed.\n• Ran a paid social campaign for Creative Explorers’ Summer Adventure Camp.",
+    "outcome": "A set of ready-to-post designs for each organisation’s own channels. The Nyerere Day pair shows the skill a network needs most: adapting one message for different members without losing either brand.",
+    "deliverables": [
+      "Nyerere Day post: DVV International East Africa",
+      "Nyerere Day post: Creative Explorers Preschool",
+      "Admissions 2026/2027 poster: Creative Explorers Preschool",
+      "Day of the African Child nutrition programme poster (Swahili): Medikea",
+      "Paid social campaign: Creative Explorers Summer Adventure Camp"
+    ],
+    "highlights": [
+      {
+        "value": "3 organisations",
+        "label": "an NGO, a preschool and a health app"
+      },
+      {
+        "value": "2 languages",
+        "label": "English and Swahili"
+      },
+      {
+        "value": "1 moment, 2 brands",
+        "label": "Nyerere Day for DVV and Creative Explorers"
+      }
+    ],
+    "coverUrl": "/images/work/social-cover.jpg",
+    "coverAlt": "Four social media posters side by side: Creative Explorers admissions, DVV International Nyerere Day, Creative Explorers Nyerere Day and Medikea’s Day of the African Child programme",
+    "gallery": [
+      {
+        "url": "/images/work/social-dvv-nyerere-day.jpg",
+        "alt": "DVV International Nyerere Day post: a painted portrait of Mwalimu Nyerere on a white and blue background",
+        "caption": "Nyerere Day for DVV International: calm and institutional."
+      },
+      {
+        "url": "/images/work/social-creative-explorers-nyerere-day.jpg",
+        "alt": "Creative Explorers Nyerere Day post: the same portrait on a bright blue, playful background",
+        "caption": "The same moment for Creative Explorers: bright and playful."
+      },
+      {
+        "url": "/images/work/social-creative-explorers-admissions.jpg",
+        "alt": "Creative Explorers admissions poster: a smiling child with a backpack and the start date, ages and location",
+        "caption": "Admissions 2026/2027: message first, then the three facts parents need."
+      },
+      {
+        "url": "/images/work/social-medikea-african-child.jpg",
+        "alt": "Medikea poster in Swahili for a child nutrition and growth programme, with prices and free consultation dates",
+        "caption": "Medikea, Day of the African Child: Swahili copy with clear prices."
+      }
+    ],
+    "featured": false
   },
   {
     "_id": "local-pt-003",
