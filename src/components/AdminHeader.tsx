@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-export type AdminSection = "overview" | "messages" | "content";
+export type AdminSection = "overview" | "messages" | "leads" | "content";
 
 export default function AdminHeader({ active }: { active: AdminSection }) {
   return (
@@ -20,6 +20,12 @@ export default function AdminHeader({ active }: { active: AdminSection }) {
           aria-current={active === "messages" ? "page" : undefined}
         >
           Messages
+        </Link>
+        <Link
+          href="/admin/leads"
+          aria-current={active === "leads" ? "page" : undefined}
+        >
+          Leads
         </Link>
         <Link
           href="/admin/content"

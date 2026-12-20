@@ -36,12 +36,35 @@ export type D1Database = {
   prepare: (query: string) => D1Statement;
 };
 
+export type ResourceLead = {
+  id: string;
+  resource: string;
+  name: string;
+  email: string;
+  x_identity: string | null;
+  marketing_opt_in: number;
+  unsubscribe_token: string;
+  unsubscribed_at: string | null;
+  file_emailed: number;
+  last_emailed_at: string | null;
+  ip_hash: string | null;
+  unlock_count: number;
+  created_at: string;
+  updated_at: string;
+  referrer: string | null;
+  user_agent: string | null;
+};
+
 export type RuntimeEnv = {
   DB?: D1Database;
   ADMIN_PASSWORD?: string;
   ADMIN_SESSION_SECRET?: string;
   RESEND_API_KEY?: string;
   CONTACT_FROM_EMAIL?: string;
+  /** Share link to the Lumen Figma file, revealed after the unlock steps. */
+  LUMEN_FIGMA_URL?: string;
+  /** Sender for the Lumen email, on a domain verified in Resend. Falls back to CONTACT_FROM_EMAIL. */
+  LUMEN_FROM_EMAIL?: string;
 };
 
 export function getRuntimeEnv(): RuntimeEnv {

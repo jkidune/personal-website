@@ -24,7 +24,8 @@ export default function SiteShell({ children }: { children: ReactNode }) {
     };
   }, []);
 
-  if (pathname.startsWith("/admin")) return children;
+  // Admin and the standalone Lumen unlock page bring their own layout.
+  if (pathname.startsWith("/admin") || pathname.startsWith("/lumen")) return children;
 
   return (
     <>
