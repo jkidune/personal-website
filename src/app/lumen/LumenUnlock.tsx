@@ -12,6 +12,7 @@ type Saved = {
   email: string;
   figmaUrl?: string;
   emailed?: boolean;
+  alreadyEmailed?: boolean;
 };
 
 const STORAGE_KEY = "lumen-unlock-v1";
@@ -92,13 +93,18 @@ export default function LumenUnlock() {
       const data = (await response.json()) as {
         figmaUrl?: string;
         emailed?: boolean;
+        alreadyEmailed?: boolean;
         error?: string;
       };
       if (!response.ok || !data.figmaUrl) {
         setError(data.error || "Something went wrong. Please try again.");
         return;
       }
-      update({ figmaUrl: data.figmaUrl, emailed: Boolean(data.emailed) });
+      update({
+        figmaUrl: data.figmaUrl,
+        emailed: Boolean(data.emailed),
+        alreadyEmailed: Boolean(data.alreadyEmailed),
+      });
       goTo(4);
     } catch {
       setError("I couldn't reach the server. Check your connection and try again.");
@@ -249,7 +255,9 @@ export default function LumenUnlock() {
           <p>
             {state.emailed
               ? `I've also sent the link to ${state.email}.`
-              : "Bookmark the link below so you can find it again."}
+              : state.alreadyEmailed
+                ? `I sent the link to ${state.email} earlier today.`
+                : "Bookmark the link below so you can find it again."}
           </p>
           <a
             className="lm-btn lm-btn-light lm-btn-block"

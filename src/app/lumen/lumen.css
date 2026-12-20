@@ -49,7 +49,8 @@ html:has(.lm) {
   margin: 0;
 }
 
-.lm a {
+/* Plain links only: button links keep their own colours. */
+.lm a:not(.lm-btn) {
   color: inherit;
 }
 

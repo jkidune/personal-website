@@ -9,6 +9,8 @@ CREATE TABLE IF NOT EXISTS resource_leads (
   unsubscribe_token TEXT NOT NULL UNIQUE,
   unsubscribed_at TEXT,
   file_emailed INTEGER NOT NULL DEFAULT 0,
+  last_emailed_at TEXT,
+  ip_hash TEXT,
   unlock_count INTEGER NOT NULL DEFAULT 1,
   created_at TEXT NOT NULL,
   updated_at TEXT NOT NULL,
@@ -19,3 +21,6 @@ CREATE TABLE IF NOT EXISTS resource_leads (
 
 CREATE INDEX IF NOT EXISTS idx_resource_leads_created_at
   ON resource_leads(resource, created_at DESC);
+
+CREATE INDEX IF NOT EXISTS idx_resource_leads_ip_hash
+  ON resource_leads(ip_hash, last_emailed_at);

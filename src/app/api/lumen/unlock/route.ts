@@ -14,6 +14,17 @@ const escapeHtml = (value: string) =>
       ]!,
   );
 
+// Email limits, so the endpoint can't be used to flood an inbox or drain the Resend quota.
+// The file link is still returned on screen when an email is skipped.
+const RECIPIENT_COOLDOWN_MS = 24 * 60 * 60 * 1000; // one email per address per day
+const IP_WINDOW_MS = 60 * 60 * 1000;
+const IP_MAX_EMAILS = 5; // emails per visitor per hour
+
+async function hashIp(ip: string) {
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(`lumen:${ip}`));
+  return Array.from(new Uint8Array(digest), (byte) => byte.toString(16).padStart(2, "0")).join("");
+}
+
 function randomToken() {
   const bytes = new Uint8Array(24);
   crypto.getRandomValues(bytes);
@@ -75,9 +86,16 @@ export async function POST(req: Request) {
   const now = new Date().toISOString();
   const referrer = req.headers.get("referer")?.slice(0, 1000) || null;
   const userAgent = req.headers.get("user-agent")?.slice(0, 1000) || null;
+  const ip =
+    req.headers.get("cf-connecting-ip") ||
+    req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
+    "";
+  const ipHash = ip ? await hashIp(ip) : null;
 
   let unsubscribeToken: string | null = null;
   let stored = false;
+  let mayEmail = false;
+  let alreadyEmailed = false;
 
   if (db) {
     try {
@@ -87,8 +105,8 @@ export async function POST(req: Request) {
         .prepare(
           `INSERT INTO resource_leads (
             id, resource, name, email, x_identity, marketing_opt_in,
-            unsubscribe_token, created_at, updated_at, referrer, user_agent
-          ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            unsubscribe_token, created_at, updated_at, referrer, user_agent, ip_hash
+          ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
           ON CONFLICT (resource, email) DO UPDATE SET
             name = excluded.name,
             x_identity = excluded.x_identity,
@@ -97,6 +115,7 @@ export async function POST(req: Request) {
               ELSE MAX(resource_leads.marketing_opt_in, excluded.marketing_opt_in)
             END,
             unlock_count = resource_leads.unlock_count + 1,
+            ip_hash = excluded.ip_hash,
             updated_at = excluded.updated_at`,
         )
         .bind(
@@ -111,17 +130,37 @@ export async function POST(req: Request) {
           now,
           referrer,
           userAgent,
+          ipHash,
         )
         .run();
 
       const row = await db
         .prepare(
-          "SELECT unsubscribe_token FROM resource_leads WHERE resource = ? AND email = ?",
+          "SELECT unsubscribe_token, last_emailed_at FROM resource_leads WHERE resource = ? AND email = ?",
         )
         .bind(LUMEN.resource, email)
-        .first<{ unsubscribe_token: string }>();
+        .first<{ unsubscribe_token: string; last_emailed_at: string | null }>();
       unsubscribeToken = row?.unsubscribe_token ?? null;
       stored = true;
+
+      const recentlyEmailed =
+        row?.last_emailed_at &&
+        Date.now() - Date.parse(row.last_emailed_at) < RECIPIENT_COOLDOWN_MS;
+
+      let ipEmails = 0;
+      if (ipHash) {
+        const since = new Date(Date.now() - IP_WINDOW_MS).toISOString();
+        const count = await db
+          .prepare(
+            "SELECT COUNT(*) AS n FROM resource_leads WHERE ip_hash = ? AND last_emailed_at > ?",
+          )
+          .bind(ipHash, since)
+          .first<{ n: number }>();
+        ipEmails = Number(count?.n ?? 0);
+      }
+
+      alreadyEmailed = Boolean(recentlyEmailed);
+      mayEmail = !recentlyEmailed && ipEmails < IP_MAX_EMAILS;
     } catch (error) {
       console.error("D1 lead insert failed", error);
     }
@@ -129,7 +168,8 @@ export async function POST(req: Request) {
 
   let emailed = false;
   const from = env.LUMEN_FROM_EMAIL || env.CONTACT_FROM_EMAIL;
-  if (env.RESEND_API_KEY && from) {
+  // Without the database there is no way to rate-limit, so no email is sent.
+  if (mayEmail && env.RESEND_API_KEY && from) {
     const firstName = name.split(/\s+/)[0];
     const unsubscribeUrl = unsubscribeToken
       ? `${SITE_URL}/api/lumen/unsubscribe?t=${unsubscribeToken}`
@@ -174,9 +214,9 @@ export async function POST(req: Request) {
     try {
       await db
         .prepare(
-          "UPDATE resource_leads SET file_emailed = 1, updated_at = ? WHERE resource = ? AND email = ?",
+          "UPDATE resource_leads SET file_emailed = 1, last_emailed_at = ?, updated_at = ? WHERE resource = ? AND email = ?",
         )
-        .bind(new Date().toISOString(), LUMEN.resource, email)
+        .bind(new Date().toISOString(), new Date().toISOString(), LUMEN.resource, email)
         .run();
     } catch (error) {
       console.error("D1 lead email flag failed", error);
@@ -184,5 +224,5 @@ export async function POST(req: Request) {
   }
 
   // The file is free: even if saving or emailing failed, the person still gets it.
-  return NextResponse.json({ success: true, figmaUrl, emailed });
+  return NextResponse.json({ success: true, figmaUrl, emailed, alreadyEmailed });
 }

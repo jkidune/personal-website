@@ -46,6 +46,8 @@ export type ResourceLead = {
   unsubscribe_token: string;
   unsubscribed_at: string | null;
   file_emailed: number;
+  last_emailed_at: string | null;
+  ip_hash: string | null;
   unlock_count: number;
   created_at: string;
   updated_at: string;
