@@ -38,6 +38,7 @@ export async function POST(req: Request) {
   }
 
   const env = getRuntimeEnv();
+  // Kept in a secret, not in this public repo, so the link only reaches people who finish the steps.
   const figmaUrl = env.LUMEN_FIGMA_URL?.trim();
 
   // Honeypot: bots fill the hidden field. Answer like a success, reveal nothing.

@@ -6,9 +6,9 @@ export const LUMEN = {
   /** Resource key stored with every lead, so other free files can reuse the table. */
   resource: "lumen",
   /** Your X username, without the @. */
-  xHandle: "YOUR_X_HANDLE",
+  xHandle: "AliyeMbugani",
   /** Link to the X post that shares Lumen. Paste it once the post is up. */
-  postUrl: "https://x.com/YOUR_X_HANDLE/status/POST_ID",
+  postUrl: "https://x.com/AliyeMbugani/status/POST_ID", // TODO: replace POST_ID once the post is up
 } as const;
 
 export const lumenFollowUrl = `https://x.com/intent/follow?screen_name=${encodeURIComponent(LUMEN.xHandle)}`;

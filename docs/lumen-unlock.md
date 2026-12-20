@@ -15,10 +15,10 @@ It runs on trust: nothing checks the follow or the repost (that needs X's paid A
 
 ## Before it goes live
 
-1. **X details.** In `src/lib/lumen.ts`, set `xHandle` (no @) and `postUrl` (the link to the Lumen post on X).
-2. **Figma link.** In Figma, open the Lumen file → Share → set "Anyone with the link" to **can view**. Copy the link.
+1. **X details.** `xHandle` is set to `AliyeMbugani` in `src/lib/lumen.ts`. Once the post is up, replace `POST_ID` in `postUrl` with the post's number.
+2. **Figma link.** In Figma, open the Lumen file → Share → set "Anyone with the link" to **can view**, or visitors will hit a request-access screen. The link is kept out of the code because this repo is public.
 3. **Secrets.** In Cloudflare → Workers & Pages → `personal-website` → Settings → Variables and secrets, add:
-   - `LUMEN_FIGMA_URL` — the Figma link from step 2
+   - `LUMEN_FIGMA_URL` — the Lumen Figma share link. Until it is set, the last step says the link isn't ready yet.
    - `LUMEN_FROM_EMAIL` — for example `Joseph Masonda <hello@your-domain>`; the domain must be verified in Resend. Without it, the API falls back to `CONTACT_FROM_EMAIL`.
    Resend's test sender (`onboarding@resend.dev`) only delivers to your own Resend account address, so visitors would not get the email. The link still shows on the page either way.
 4. **Database table.** Apply the new migration to the existing D1 database:
