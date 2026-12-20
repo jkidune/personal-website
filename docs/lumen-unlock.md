@@ -15,7 +15,7 @@ It runs on trust: nothing checks the follow or the repost (that needs X's paid A
 
 ## Before it goes live
 
-1. **X details.** `xHandle` is set to `AliyeMbugani` in `src/lib/lumen.ts`. Once the post is up, replace `POST_ID` in `postUrl` with the post's number.
+1. **X details.** `xHandle` and `postUrl` are set in `src/lib/lumen.ts`.
 2. **Figma link.** In Figma, open the Lumen file → Share → set "Anyone with the link" to **can view**, or visitors will hit a request-access screen. The link is kept out of the code because this repo is public.
 3. **Secrets.** In Cloudflare → Workers & Pages → `personal-website` → Settings → Variables and secrets, add:
    - `LUMEN_FIGMA_URL` — the Lumen Figma share link. Until it is set, the last step says the link isn't ready yet.

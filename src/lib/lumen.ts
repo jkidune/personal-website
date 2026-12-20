@@ -8,7 +8,7 @@ export const LUMEN = {
   /** Your X username, without the @. */
   xHandle: "AliyeMbugani",
   /** Link to the X post that shares Lumen. Paste it once the post is up. */
-  postUrl: "https://x.com/AliyeMbugani/status/POST_ID", // TODO: replace POST_ID once the post is up
+  postUrl: "https://x.com/AliyeMbugani/status/2134722545375133896",
 } as const;
 
 export const lumenFollowUrl = `https://x.com/intent/follow?screen_name=${encodeURIComponent(LUMEN.xHandle)}`;
